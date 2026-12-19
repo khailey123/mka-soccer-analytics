@@ -1,0 +1,20 @@
+game_group,date,opponent,location,result,mka_score,opp_score,competition,mka_first_half_attacking_goal_column,mka_second_half_attacking_goal_column,charted_events,simulated_events,total_events,data_source
+1,2026-09-01,West Essex,Away,T,0,0,Regular Season,41,0,0,618,618,simulated_from_charted
+2,2026-09-03,Montclair,Home,W,4,1,Regular Season,41,0,0,644,644,simulated_from_charted
+3,2026-09-09,Seton Hall Prep,Away,L,1,2,Regular Season,41,0,0,696,696,simulated_from_charted
+4,2026-09-16,Glen Ridge,Home,W,3,1,Regular Season,41,0,518,2,520,charted_live_plus_score_matched
+5,2026-09-18,Ridgewood,Home,T,1,1,Regular Season,41,0,510,0,510,charted_live
+6,2026-09-23,St. Benedict's,Home,L,1,2,Regular Season,41,0,866,1,867,charted_live_plus_score_matched
+7,2026-09-28,St. Joseph (Met.),Home,W,2,1,Regular Season,41,0,0,665,665,simulated_from_charted
+8,2026-09-30,West Orange,Away,L,0,2,Regular Season,0,41,952,0,952,charted_live
+9,2026-10-05,Columbia,Home,W,5,2,Regular Season,41,0,869,2,871,charted_live_plus_score_matched
+10,2026-10-07,Blair,Away,W,4,0,Regular Season,41,0,0,649,649,simulated_from_charted
+11,2026-10-10,Livingston,Home,W,3,1,Regular Season,41,0,1000,0,1000,charted_live
+12,2026-10-17,Irvington (ECT),Home,W,4,2,"Essex County Tournament, Second Round",0,41,466,3,469,charted_live_plus_score_matched
+13,2026-10-20,Glen Ridge (ECT),Home,W,1,0,"Essex County Tournament, Quarterfinal Round",41,0,84,635,719,charted_live_plus_score_matched
+14,2026-10-22,Newark Academy (Preps),Home,W,4,1,"Prep B Tournament, Semifinal Round",41,0,32,612,644,charted_live_plus_score_matched
+15,2026-10-24,St. Benedict's (ECT),Away,L,0,3,"Essex County Tournament, Semifinal Round",41,0,0,563,563,simulated_from_charted
+16,2026-10-29,Gill St. Bernard's (Preps Final),Home,L,2,3,"Prep B Tournament, Final Round",41,0,0,721,721,simulated_from_charted
+17,2026-11-05,Morristown-Beard (NJSIAA QF),Home,W,6,0,"NJSIAA North Jersey Non-Public B, Quarterfinal",41,0,0,644,644,simulated_from_charted
+18,2026-11-09,Gill St. Bernard's (NJSIAA SF),Home,W,3,2,"NJSIAA North Jersey Non-Public B, Semifinal",41,0,0,573,573,simulated_from_charted
+19,2026-11-12,St. Thomas Aquinas (NJSIAA Final),Away,L,0,4,"NJSIAA North Jersey Non-Public B, Final",41,0,0,568,568,simulated_from_charted
