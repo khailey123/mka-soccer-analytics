@@ -1,0 +1,350 @@
+event_id,game_group,half,team,player_number,event_type,is_goal,start_row,start_column,attacking_goal_column,body_part,technique,situation,assist_type,defensive_pressure,goalkeeper_position,shooter_movement,first_time,defenders_in_box,dribble_before_shot,touches_before_shot,goal_target_row,goal_target_column,data_source
+34,1,1st Half,opponent,,Post,0,14,3,0,Head,Header,Corner,Cross,Moderate,Center of goal,Stationary,1,4+,0,1,1,0,simulated_from_charted
+130,1,1st Half,mka,17,Over,0,13,24,41,Right foot,Volley,Open play,None,Moderate,Center of goal,Stationary,1,2,0,1,,,simulated_from_charted
+196,1,1st Half,opponent,,Over,0,21,17,0,Right foot,Driven,Open play,None,Heavy,Off line,Running onto ball,0,4+,1,1,,,simulated_from_charted
+221,1,1st Half,mka,18,Save,0,16,30,41,Right foot,Placed,Free kick,None,Light,Center of goal,Stationary,0,4+,0,1,1,0,simulated_from_charted
+222,1,1st Half,opponent,,Save,0,17,17,0,Right foot,Driven,Open play,Pass,Moderate,Near post,Running onto ball,0,4+,1,2,1,2,simulated_from_charted
+244,1,1st Half,mka,14,Post,0,2,24,41,Right foot,Driven,Open play,Pass,None,Center of goal,Running onto ball,0,4+,0,1,0,6,simulated_from_charted
+245,1,1st Half,opponent,,Wide,0,12,5,0,Left foot,Driven,Open play,Pass,Moderate,Center of goal,Running onto ball,1,3,0,1,,,simulated_from_charted
+385,1,2nd Half,opponent,,Save,0,15,39,41,Right foot,Placed,Free kick,Cross,Light,Center of goal,Stationary,1,4+,0,1,2,0,simulated_from_charted
+449,1,2nd Half,mka,10,Save,0,11,17,0,Right foot,Placed,Open play,Pass,Moderate,Center of goal,Running onto ball,0,0,1,3,1,3,simulated_from_charted
+450,1,2nd Half,mka,16,Over,0,9,17,0,Left foot,Driven,Open play,Through ball,None,Center of goal,Running onto ball,1,4+,0,1,,,simulated_from_charted
+476,1,2nd Half,mka,14,Over,0,5,17,0,Right foot,Driven,Free kick,None,None,Center of goal,Stationary,1,4+,0,1,,,simulated_from_charted
+477,1,2nd Half,mka,17,Over,0,13,17,0,Right foot,Volley,Open play,None,Moderate,Center of goal,Stationary,1,2,0,1,,,simulated_from_charted
+494,1,2nd Half,mka,9,Wide,0,17,5,0,Left foot,Driven,Open play,None,Moderate,Near post,Cutting inside,0,4+,1,4+,,,simulated_from_charted
+495,1,2nd Half,mka,8,Wide,0,13,17,0,Head,Header,Open play,Cross,Heavy,Center of goal,Stationary,1,1,0,1,,,simulated_from_charted
+496,1,2nd Half,opponent,,Save,0,12,28,41,Right foot,Placed,Free kick,Pass,None,Center of goal,Stationary,0,4+,0,1,2,0,simulated_from_charted
+619,2,1st Half,mka,9,Goal,1,12,36,41,Right foot,Placed,Penalty,None,None,Center of goal,Running onto ball,1,0,0,1,0,4,simulated_from_charted
+643,2,1st Half,mka,9,Blocked,0,15,24,41,Right foot,Placed,Open play,Through ball,Moderate,Off line,Running onto ball,0,0,1,4+,,,simulated_from_charted
+669,2,1st Half,mka,10,Save,0,18,39,41,Right foot,Placed,Open play,Through ball,Heavy,Near post,Running onto ball,1,1,1,1,2,6,simulated_from_charted
+688,2,1st Half,opponent,,Wide,0,16,1,0,Head,Header,Corner,Cross,Heavy,Center of goal,Stationary,1,4+,0,1,,,simulated_from_charted
+781,2,1st Half,opponent,,Post,0,17,11,0,Left foot,Half volley,Open play,Pass,Light,Center of goal,Running onto ball,0,0,0,1,0,7,simulated_from_charted
+910,2,1st Half,mka,9,Goal,1,18,36,41,Left foot,Placed,Open play,Pass,Moderate,Near post,Running onto ball,0,3,0,1,2,7,simulated_from_charted
+911,2,1st Half,mka,14,Blocked,0,12,24,41,Left foot,Driven,Free kick,None,None,Center of goal,Running onto ball,1,4+,0,1,,,simulated_from_charted
+980,2,2nd Half,mka,14,Goal,1,16,3,0,Head,Placed,Open play,Cross,Moderate,Center of goal,Stationary,1,3,0,1,2,0,simulated_from_charted
+981,2,2nd Half,opponent,,Over,0,12,24,41,Head,Header,Free kick,None,None,Center of goal,Running onto ball,1,3,0,1,,,simulated_from_charted
+982,2,2nd Half,opponent,,Blocked,0,9,24,41,Right foot,Driven,Open play,Pass,Heavy,Near post,Stationary,0,2,1,1,,,simulated_from_charted
+1029,2,2nd Half,mka,4,Goal,1,14,3,0,Head,Header,Corner,Set piece,Heavy,Center of goal,Running onto ball,1,4+,0,1,1,6,simulated_from_charted
+1030,2,2nd Half,opponent,,Goal,1,13,36,41,Right foot,Placed,Penalty,None,None,Center of goal,Stationary,1,0,0,1,2,1,simulated_from_charted
+1031,2,2nd Half,mka,8,Blocked,0,8,6,0,Left foot,Driven,Open play,Pass,Light,Near post,Running onto ball,1,4+,1,3,,,simulated_from_charted
+1080,2,2nd Half,opponent,,Save,0,17,40,41,Right foot,Driven,Open play,Through ball,Light,Near post,Stationary,0,4+,1,4+,2,6,simulated_from_charted
+1126,2,2nd Half,mka,18,Post,0,15,2,0,Head,Header,Corner,Set piece,Moderate,Center of goal,Running onto ball,1,1,0,1,0,5,simulated_from_charted
+1151,2,2nd Half,mka,4,Wide,0,9,8,0,Left foot,Placed,Counterattack,Pass,Moderate,Center of goal,Running onto ball,1,3,1,2,,,simulated_from_charted
+1152,2,2nd Half,opponent,,Save,0,14,35,41,Right foot,Driven,Open play,None,Moderate,Center of goal,Running onto ball,0,2,1,2,2,6,simulated_from_charted
+1165,2,2nd Half,mka,8,Over,0,13,17,0,Right foot,Chip,Open play,Pass,None,Center of goal,Running onto ball,1,2,0,1,,,simulated_from_charted
+1166,2,2nd Half,opponent,,Wide,0,17,34,41,Right foot,Driven,Open play,Cross,Light,Center of goal,Running onto ball,1,3,0,1,,,simulated_from_charted
+1167,2,2nd Half,opponent,,Post,0,2,24,41,Right foot,Driven,Open play,Pass,None,Center of goal,Running onto ball,0,4+,0,1,0,6,simulated_from_charted
+1195,2,2nd Half,mka,10,Blocked,0,24,17,0,Right foot,Driven,Corner,None,Heavy,Center of goal,Stationary,0,4+,0,1,0,5,simulated_from_charted
+1481,3,1st Half,opponent,,Save,0,9,2,0,Right foot,Placed,Counterattack,Pass,Heavy,Near post,Running onto ball,0,4+,0,1,2,0,simulated_from_charted
+1530,3,1st Half,opponent,,Wide,0,10,17,0,Head,Header,Open play,Cross,Light,Center of goal,Stationary,1,3,0,1,,,simulated_from_charted
+1550,3,1st Half,opponent,,Save,0,7,17,0,Right foot,Driven,Open play,Pass,Moderate,Near post,Stationary,0,4+,1,3,2,4,simulated_from_charted
+1629,3,2nd Half,mka,9,Save,0,16,7,0,Right foot,Volley,Open play,None,Moderate,Near post,Running onto ball,1,3,0,1,2,0,simulated_from_charted
+1630,3,2nd Half,opponent,,Wide,0,13,36,41,Left foot,Driven,Open play,Pass,Moderate,Center of goal,Running onto ball,1,3,0,1,,,simulated_from_charted
+1652,3,2nd Half,opponent,,Goal,1,13,24,41,Left foot,Chip,Open play,Cross,None,Off line,Stationary,0,4+,0,1,1,3,simulated_from_charted
+1680,3,2nd Half,mka,3,Goal,1,13,17,0,Right foot,Driven,Open play,Pass,Light,Center of goal,Running onto ball,0,3,0,1,0,3,simulated_from_charted
+1681,3,2nd Half,mka,19,Post,0,15,2,0,Head,Header,Corner,Cross,Moderate,Center of goal,Stationary,1,4+,0,1,1,0,simulated_from_charted
+1822,3,2nd Half,mka,16,Over,0,9,17,0,Left foot,Driven,Open play,Through ball,None,Center of goal,Running onto ball,1,4+,0,1,,,simulated_from_charted
+1823,3,2nd Half,mka,4,Save,0,13,17,0,Right foot,Placed,Open play,None,Moderate,Center of goal,Stationary,0,1,1,1,0,5,simulated_from_charted
+1884,3,2nd Half,opponent,,Goal,1,12,24,41,Right foot,Driven,Open play,Pass,Light,Center of goal,Running onto ball,0,3,0,1,0,3,simulated_from_charted
+1910,3,2nd Half,mka,2,Wide,0,7,7,0,Left foot,Driven,Open play,None,Moderate,Center of goal,Running onto ball,1,4+,1,2,,,simulated_from_charted
+1937,3,2nd Half,mka,8,Post,0,13,3,0,Head,Header,Corner,Cross,Moderate,Center of goal,Stationary,1,4+,0,1,1,0,simulated_from_charted
+1959,4,1st Half,mka,14,Goal,1,14,24,41,Head,Header,Open play,Cross,Light,Near post,Running onto ball,1,4+,0,1,1,0,simulated_from_charted
+1970,4,first,mka,19,Goal,1,17,40,0,Other,Placed,Open play,None,Moderate,Far post,Running onto ball,1,1,0,1,2,7,charted_live
+1996,4,first,mka,8,Over,0,13,35,0,Head,Header,Free kick,None,None,Center of goal,Running onto ball,1,3,0,1,,,charted_live
+2041,4,first,opponent,,Goal,1,13,5,41,Right foot,Driven,Open play,None,Light,Center of goal,Running onto ball,1,2,1,1,2,6,charted_live
+2059,4,first,mka,16,Over,0,10,37,0,Left foot,Driven,Open play,Through ball,None,Center of goal,Running onto ball,1,4+,0,1,,,charted_live
+2087,4,first,opponent,,Blocked,0,15,4,41,Head,Driven,Open play,Pass,Moderate,Center of goal,Stationary,0,4+,0,1,1,3,charted_live
+2106,4,first,opponent,,Blocked,0,26,0,41,Right foot,Driven,Corner,None,Heavy,Center of goal,Stationary,0,4+,0,1,0,5,charted_live
+2140,4,first,opponent,,Save,0,9,13,41,Right foot,Driven,Open play,None,Moderate,Center of goal,Cutting inside,0,1,1,4+,1,3,charted_live
+2295,4,first,mka,14,Blocked,0,12,33,0,Left foot,Driven,Free kick,None,None,Center of goal,Running onto ball,1,4+,0,1,,,charted_live
+2322,4,first,opponent,,Save,0,18,2,41,Left foot,Driven,Open play,None,Heavy,Near post,Running onto ball,0,2,1,4+,1,1,charted_live
+2323,4,first,opponent,,Save,0,12,2,41,Head,Header,Counterattack,Cross,Light,Center of goal,Running onto ball,1,3,0,1,1,6,charted_live
+2381,4,second,opponent,,Save,0,11,36,41,Right foot,Driven,Open play,None,Light,Center of goal,Running onto ball,0,3,1,4+,2,2,charted_live
+2395,4,second,opponent,,Wide,0,14,30,41,Right foot,Driven,Open play,Pass,Moderate,Center of goal,Stationary,0,3,0,1,,,charted_live
+2416,4,second,opponent,,Save,0,6,36,41,Left foot,Driven,Open play,None,Moderate,Near post,Stationary,0,3,1,3,1,0,charted_live
+2432,4,second,mka,10,Over,0,10,4,0,Head,Header,Open play,Cross,Heavy,Center of goal,Running onto ball,1,4+,0,1,,,charted_live
+2472,4,second,mka,9,Wide,0,12,5,0,Left foot,Driven,Open play,Pass,Moderate,Center of goal,Running onto ball,1,3,0,1,,,charted_live
+2478,4,2nd Half,mka,19,Goal,1,12,17,0,Right foot,Driven,Open play,None,Light,Center of goal,Running onto ball,1,2,1,1,2,6,simulated_from_charted
+2503,5,first,mka,14,Over,0,4,34,0,Right foot,Driven,Free kick,None,None,Center of goal,Stationary,1,4+,0,1,,,charted_live
+2675,5,first,opponent,,Over,0,14,8,41,Right foot,Chip,Open play,Pass,None,Center of goal,Running onto ball,1,2,0,1,,,charted_live
+2805,5,second,opponent,,Over,0,11,31,41,Right foot,Placed,Free kick,None,Moderate,Center of goal,Stationary,1,4+,0,1,,,charted_live
+2827,5,second,opponent,,Goal,1,12,36,41,Right foot,Driven,Open play,Pass,None,Center of goal,Running onto ball,1,1,0,1,2,5,charted_live
+2834,5,second,opponent,,Save,0,11,36,41,Head,Header,Corner,Cross,Heavy,Center of goal,Stationary,1,4+,0,1,0,4,charted_live
+2848,5,second,mka,8,Save,0,18,6,0,Left foot,Driven,Open play,None,Moderate,Center of goal,Running onto ball,0,4+,0,1,2,2,charted_live
+2880,5,second,mka,,Save,0,14,5,0,Left foot,Driven,Open play,None,Moderate,Center of goal,Stationary,0,1,0,1,1,3,charted_live
+2897,5,second,mka,9,Goal,1,13,4,0,Right foot,Driven,Penalty,None,None,Center of goal,Running onto ball,1,0,0,1,0,2,charted_live
+2989,6,1st Half,mka,10,Goal,1,13,24,41,Right foot,Driven,Open play,None,Light,Center of goal,Running onto ball,1,2,1,1,2,6,simulated_from_charted
+3155,6,first,mka,14,Post,0,2,33,0,Right foot,Driven,Open play,Pass,None,Center of goal,Running onto ball,0,4+,0,1,0,6,charted_live
+3159,6,first,mka,9,Wide,0,13,38,0,Head,Header,Corner,Set piece,Heavy,Near post,Stationary,1,4+,0,1,,,charted_live
+3359,6,first,opponent,,Goal,1,13,2,41,Left foot,Chip,Open play,Cross,None,Off line,Stationary,0,4+,0,1,1,3,charted_live
+3401,6,first,opponent,,Blocked,0,17,8,41,Right foot,Chip,Open play,Pass,Heavy,Center of goal,Stationary,0,2,0,1,,,charted_live
+3434,6,first,opponent,,Wide,0,17,1,41,Left foot,Placed,Open play,Cross,Heavy,Near post,Running onto ball,1,4+,0,1,,,charted_live
+3450,6,first,opponent,,Blocked,0,14,14,41,Right foot,Placed,Free kick,None,None,Near post,Stationary,1,1,0,1,,,charted_live
+3479,6,first,mka,2,Wide,0,17,39,0,Head,Driven,Open play,Cross,Light,Near post,Stationary,1,4+,0,1,,,charted_live
+3634,6,second,opponent,,Save,0,9,23,41,Right foot,Driven,Open play,None,Moderate,Center of goal,Running onto ball,0,4+,0,1,2,4,charted_live
+3665,6,second,mka,8,Blocked,0,15,6,0,Right foot,Driven,Open play,None,Heavy,Center of goal,Stationary,1,4+,0,1,1,3,charted_live
+3772,6,second,opponent,,Goal,1,13,37,41,Right foot,Placed,Penalty,None,None,Center of goal,Stationary,1,0,0,1,2,1,charted_live
+3798,6,second,opponent,,Save,0,16,39,41,Right foot,Driven,Open play,Through ball,Light,Near post,Stationary,0,4+,1,4+,2,6,charted_live
+3821,6,second,opponent,,Blocked,0,17,36,41,Right foot,Driven,Open play,None,Heavy,Near post,Running onto ball,0,4+,1,4+,2,7,charted_live
+3856,7,1st Half,mka,14,Goal,1,12,38,41,Right foot,Driven,Penalty,None,None,Center of goal,Running onto ball,1,0,0,1,0,2,simulated_from_charted
+3857,7,1st Half,opponent,,Goal,1,19,7,0,Left foot,Placed,Open play,Pass,Moderate,Near post,Running onto ball,0,3,0,1,2,7,simulated_from_charted
+3858,7,1st Half,opponent,,Post,0,2,17,0,Right foot,Driven,Open play,Pass,None,Center of goal,Running onto ball,0,4+,0,1,0,6,simulated_from_charted
+3981,7,1st Half,mka,19,Goal,1,13,36,41,Right foot,Placed,Penalty,None,None,Center of goal,Stationary,1,0,0,1,2,1,simulated_from_charted
+4025,7,1st Half,mka,18,Blocked,0,9,24,41,Right foot,Driven,Open play,Cross,Light,Near post,Running onto ball,1,4+,0,1,,,simulated_from_charted
+4057,7,1st Half,opponent,,Post,0,16,3,0,Head,Header,Corner,Set piece,Moderate,Center of goal,Running onto ball,1,1,0,1,0,5,simulated_from_charted
+4088,7,1st Half,opponent,,Post,0,17,3,0,Head,Header,Corner,Set piece,Moderate,Center of goal,Running onto ball,1,1,0,1,0,5,simulated_from_charted
+4111,7,1st Half,opponent,,Wide,0,10,17,0,Head,Header,Open play,Cross,Light,Center of goal,Stationary,1,3,0,1,,,simulated_from_charted
+4141,7,1st Half,mka,8,Over,0,14,34,41,Left foot,Half volley,Open play,Pass,Heavy,Center of goal,Stationary,0,4+,0,2,,,simulated_from_charted
+4142,7,1st Half,opponent,,Over,0,14,17,0,Right foot,Chip,Open play,Pass,None,Center of goal,Running onto ball,1,2,0,1,,,simulated_from_charted
+4176,7,1st Half,mka,8,Save,0,8,38,41,Right foot,Half volley,Corner,Cross,None,Near post,Stationary,1,4+,0,1,1,0,simulated_from_charted
+4177,7,1st Half,opponent,,Wide,0,13,12,0,Right foot,Driven,Open play,Pass,Moderate,Center of goal,Stationary,0,3,0,1,,,simulated_from_charted
+4262,7,2nd Half,mka,11,Wide,0,15,17,0,Right foot,Placed,Open play,Cutback,Light,Center of goal,Stationary,0,1,1,3,,,simulated_from_charted
+4370,7,2nd Half,mka,14,Save,0,12,13,0,Right foot,Placed,Free kick,Pass,None,Center of goal,Stationary,0,4+,0,1,2,0,simulated_from_charted
+4396,7,2nd Half,opponent,,Blocked,0,16,33,41,Left foot,Driven,Open play,None,Moderate,Center of goal,Running onto ball,1,4+,0,1,2,0,simulated_from_charted
+4454,7,2nd Half,mka,19,Over,0,7,17,0,Right foot,Driven,Open play,Pass,Light,Near post,Running onto ball,0,3,1,2,,,simulated_from_charted
+4493,7,2nd Half,mka,8,Blocked,0,14,7,0,Right foot,Driven,Open play,None,Heavy,Center of goal,Stationary,1,4+,0,1,1,3,simulated_from_charted
+4546,8,first,opponent,,Wide,0,18,40,0,Left foot,Driven,Open play,None,Heavy,Far post,Arriving late,1,3,1,4+,,,charted_live
+4622,8,first,mka,17,Wide,0,7,6,41,Right foot,Driven,Open play,Pass,Light,Far post,Running onto ball,0,1,0,1,2,0,charted_live
+4779,8,first,opponent,,Over,0,7,38,0,Left foot,Chip,Open play,Through ball,Moderate,Off line,Running onto ball,1,4+,0,1,,,charted_live
+4803,8,first,opponent,,Save,0,11,37,0,Head,Header,Open play,Cross,Moderate,Center of goal,Running onto ball,1,4+,0,1,1,4,charted_live
+4817,8,first,mka,6,Wide,0,11,5,41,Head,Header,Open play,Cross,Light,Center of goal,Stationary,1,3,0,1,,,charted_live
+4890,8,first,mka,5,Wide,0,13,3,41,Head,Header,Open play,Cross,Heavy,Center of goal,Stationary,1,1,0,1,,,charted_live
+4977,8,first,opponent,,Goal,1,11,36,0,Left foot,Placed,Open play,None,Heavy,Center of goal,Running onto ball,1,4+,0,1,2,6,charted_live
+5118,8,second,opponent,,Wide,0,8,8,0,Left foot,Driven,Open play,None,Moderate,Center of goal,Running onto ball,1,4+,1,2,,,charted_live
+5145,8,second,opponent,,Goal,1,14,2,0,Right foot,Driven,Open play,None,Heavy,Center of goal,Running onto ball,1,4+,0,1,2,0,charted_live
+5155,8,second,opponent,,Post,0,16,3,0,Head,Header,Corner,Set piece,Moderate,Center of goal,Running onto ball,1,1,0,1,0,5,charted_live
+5165,8,second,mka,8,Blocked,0,9,36,41,Left foot,Driven,Open play,Pass,Light,Near post,Running onto ball,1,4+,1,3,,,charted_live
+5192,8,second,mka,9,Wide,0,16,40,41,Head,Header,Corner,Cross,Heavy,Center of goal,Stationary,1,4+,0,1,,,charted_live
+5199,8,second,mka,9,Save,0,17,38,41,Right foot,Driven,Open play,Pass,Moderate,Near post,Cutting inside,1,4+,1,1,2,6,charted_live
+5202,8,second,mka,8,Save,0,7,38,41,Right foot,Half volley,Corner,Cross,None,Near post,Stationary,1,4+,0,1,1,0,charted_live
+5217,8,second,opponent,,Wide,0,13,4,0,Head,Header,Open play,Cross,Moderate,Center of goal,Stationary,1,4+,0,1,,,charted_live
+5224,8,second,opponent,,Over,0,13,11,0,Right foot,Volley,Open play,None,None,Center of goal,Running onto ball,1,4+,0,1,,,charted_live
+5276,8,second,mka,14,Save,0,17,29,41,Right foot,Placed,Free kick,None,Light,Center of goal,Stationary,0,4+,0,1,1,0,charted_live
+5285,8,second,opponent,,Blocked,0,14,5,0,Right foot,Driven,Open play,None,Heavy,Center of goal,Stationary,1,3,0,1,2,3,charted_live
+5287,8,second,opponent,,Post,0,14,3,0,Head,Header,Corner,Cross,Moderate,Center of goal,Stationary,1,4+,0,1,1,0,charted_live
+5299,8,second,opponent,,Save,0,16,2,0,Right foot,Placed,Free kick,Cross,Light,Center of goal,Stationary,1,4+,0,1,2,0,charted_live
+5309,8,second,mka,10,Over,0,11,32,41,Left foot,Driven,Open play,None,Moderate,Not visible,Stationary,0,1,1,4+,,,charted_live
+5434,8,second,opponent,,Save,0,7,7,0,Left foot,Placed,Free kick,None,None,Not visible,Stationary,1,4+,0,1,0,6,charted_live
+5473,9,1st Half,mka,19,Goal,1,16,39,41,Right foot,Driven,Open play,None,None,Near post,Running onto ball,1,3,0,1,2,3,simulated_from_charted
+5533,9,first,opponent,,Wide,0,15,8,41,Right foot,Placed,Open play,Cutback,Light,Center of goal,Stationary,0,1,1,3,,,charted_live
+5548,9,first,mka,10,Save,0,11,33,0,Right foot,Placed,Open play,Pass,Moderate,Center of goal,Running onto ball,0,0,1,3,1,3,charted_live
+5631,9,first,opponent,,Over,0,7,7,41,Right foot,Driven,Open play,Pass,Light,Near post,Running onto ball,0,3,1,2,,,charted_live
+5687,9,first,opponent,,Wide,0,11,4,41,Head,Header,Open play,Cross,Heavy,Near post,Running onto ball,1,4+,0,1,,,charted_live
+5699,9,first,opponent,,Goal,1,11,1,41,Right foot,Placed,Open play,Cross,Moderate,Center of goal,Arriving late,1,4+,0,1,2,6,charted_live
+5727,9,first,opponent,,Save,0,6,4,41,Right foot,Driven,Open play,Pass,Moderate,Near post,Stationary,0,4+,1,3,2,4,charted_live
+5738,9,first,opponent,,Blocked,0,10,9,41,Right foot,Driven,Open play,Pass,Heavy,Near post,Stationary,0,2,1,1,,,charted_live
+5747,9,first,opponent,,Over,0,8,9,41,Right foot,Chip,Open play,Pass,Moderate,Center of goal,Running onto ball,1,3,0,1,,,charted_live
+5772,9,first,mka,14,Goal,1,14,38,0,Head,Header,Open play,Cross,Light,Near post,Running onto ball,1,4+,0,1,1,0,charted_live
+5810,9,first,mka,9,Over,0,17,36,0,Right foot,Chip,Counterattack,Through ball,Heavy,Off line,Running onto ball,0,1,1,1,,,charted_live
+5815,9,first,opponent,,Over,0,20,6,41,Right foot,Driven,Open play,None,Heavy,Off line,Running onto ball,0,4+,1,1,,,charted_live
+5832,9,first,mka,9,Blocked,0,8,34,0,Right foot,Driven,Open play,None,Heavy,Center of goal,Cutting inside,0,4+,1,3,,,charted_live
+5890,9,first,mka,,Save,0,16,40,0,Right foot,Driven,Open play,None,Moderate,Center of goal,Running onto ball,0,1,0,1,2,6,charted_live
+5909,9,first,mka,,Blocked,0,13,32,0,Right foot,Driven,Open play,None,Moderate,Center of goal,Stationary,0,1,1,4+,2,4,charted_live
+6005,9,second,mka,8,Over,0,13,7,0,Left foot,Half volley,Open play,Pass,Heavy,Center of goal,Stationary,0,4+,0,2,,,charted_live
+6040,9,second,mka,9,Goal,1,13,4,0,Right foot,Driven,Penalty,None,None,Center of goal,Running onto ball,0,0,0,1,0,2,charted_live
+6059,9,second,mka,14,Goal,1,15,3,0,Head,Placed,Open play,Cross,Moderate,Center of goal,Stationary,1,3,0,1,2,0,charted_live
+6066,9,2nd Half,opponent,,Goal,1,13,37,41,Right foot,Placed,Penalty,None,None,Center of goal,Running onto ball,1,0,0,1,0,4,simulated_from_charted
+6181,9,second,mka,14,Save,0,7,11,0,Right foot,Driven,Free kick,None,None,Center of goal,Stationary,1,1,0,1,2,5,charted_live
+6263,9,second,mka,9,Goal,1,18,6,0,Left foot,Placed,Open play,Pass,Moderate,Near post,Running onto ball,0,3,0,1,2,7,charted_live
+6308,9,second,opponent,,Over,0,19,31,41,Right foot,Driven,Open play,Pass,None,Center of goal,Stationary,0,2,1,2,0,6,charted_live
+6316,9,second,opponent,,Wide,0,16,34,41,Right foot,Driven,Open play,Through ball,Light,Near post,Running onto ball,0,2,1,1,2,7,charted_live
+6336,9,second,opponent,,Save,0,11,28,41,Right foot,Placed,Free kick,Pass,None,Center of goal,Stationary,0,4+,0,1,2,0,charted_live
+6364,10,1st Half,opponent,,Over,0,16,17,0,Right foot,Chip,Counterattack,Through ball,Heavy,Off line,Running onto ball,0,1,1,1,,,simulated_from_charted
+6433,10,1st Half,mka,11,Goal,1,13,38,41,Right foot,Placed,Penalty,None,None,Center of goal,Stationary,1,0,0,1,2,1,simulated_from_charted
+6434,10,1st Half,opponent,,Wide,0,16,17,0,Left foot,Placed,Open play,Cross,Heavy,Near post,Running onto ball,1,4+,0,1,,,simulated_from_charted
+6497,10,1st Half,opponent,,Post,0,16,4,0,Head,Header,Corner,Set piece,Moderate,Center of goal,Running onto ball,1,1,0,1,0,5,simulated_from_charted
+6498,10,1st Half,opponent,,Blocked,0,10,17,0,Right foot,Driven,Open play,Pass,Heavy,Near post,Stationary,0,2,1,1,,,simulated_from_charted
+6512,10,1st Half,mka,18,Goal,1,12,24,41,Right foot,Driven,Open play,Pass,Light,Center of goal,Running onto ball,0,3,0,1,0,3,simulated_from_charted
+6535,10,1st Half,mka,10,Over,0,19,24,41,Right foot,Driven,Open play,None,Heavy,Off line,Running onto ball,0,4+,1,1,,,simulated_from_charted
+6578,10,1st Half,mka,8,Save,0,12,35,41,Right foot,Driven,Open play,None,Light,Center of goal,Running onto ball,0,3,1,4+,2,2,simulated_from_charted
+6682,10,2nd Half,mka,9,Goal,1,12,5,0,Right foot,Placed,Penalty,None,None,Center of goal,Running onto ball,1,0,0,1,0,4,simulated_from_charted
+6683,10,2nd Half,mka,14,Post,0,2,17,0,Right foot,Driven,Open play,Pass,None,Center of goal,Running onto ball,0,4+,0,1,0,6,simulated_from_charted
+6737,10,2nd Half,opponent,,Wide,0,17,24,41,Left foot,Driven,Open play,None,Heavy,Far post,Arriving late,1,3,1,4+,,,simulated_from_charted
+6762,10,2nd Half,mka,25,Over,0,19,11,0,Right foot,Driven,Open play,Pass,None,Center of goal,Stationary,0,2,1,2,0,6,simulated_from_charted
+6787,10,2nd Half,mka,14,Wide,0,18,6,0,Right foot,Driven,Open play,Cross,Light,Center of goal,Running onto ball,1,3,0,1,,,simulated_from_charted
+6859,10,2nd Half,mka,14,Goal,1,9,17,0,Right foot,Placed,Open play,Pass,Moderate,Center of goal,Running onto ball,0,2,1,4+,2,7,simulated_from_charted
+6877,10,2nd Half,mka,4,Post,0,15,12,0,Left foot,Half volley,Open play,Pass,Light,Center of goal,Running onto ball,0,0,0,1,0,7,simulated_from_charted
+6970,10,2nd Half,mka,25,Over,0,6,17,0,Left foot,Chip,Open play,Through ball,Moderate,Off line,Running onto ball,1,4+,0,1,,,simulated_from_charted
+7040,11,first,opponent,,Over,0,18,3,41,Left foot,Chip,Open play,Through ball,Heavy,Near post,Running onto ball,0,3,1,1,,,charted_live
+7071,11,first,opponent,,Save,0,17,7,41,Right foot,Placed,Open play,Pass,Heavy,Center of goal,Arriving late,0,2,0,1,2,4,charted_live
+7099,11,first,mka,14,Over,0,10,33,0,Right foot,Placed,Open play,None,Light,Center of goal,Running onto ball,0,2,1,4+,,,charted_live
+7136,11,first,mka,14,Goal,1,8,36,0,Right foot,Placed,Open play,Pass,Moderate,Center of goal,Running onto ball,0,2,1,4+,2,7,charted_live
+7189,11,first,mka,17,Over,0,13,32,0,Right foot,Volley,Open play,None,Moderate,Center of goal,Stationary,1,2,0,1,,,charted_live
+7250,11,first,opponent,,Blocked,0,16,5,41,Right foot,Driven,Open play,Pass,Moderate,Center of goal,Running onto ball,0,1,0,1,1,4,charted_live
+7252,11,first,opponent,,Over,0,12,3,41,Left foot,Driven,Open play,None,Moderate,Center of goal,Arriving late,0,3,0,1,,,charted_live
+7261,11,first,mka,8,Over,0,13,28,0,Right foot,Driven,Counterattack,None,Moderate,Center of goal,Running onto ball,1,3,0,1,0,5,charted_live
+7270,11,first,mka,14,Save,0,6,35,0,Right foot,Driven,Open play,None,Heavy,Near post,Running onto ball,0,3,1,4+,2,0,charted_live
+7299,11,first,mka,11,Blocked,0,9,32,0,Right foot,Driven,Open play,Cross,Light,Near post,Running onto ball,1,4+,0,1,,,charted_live
+7302,11,first,mka,11,Over,0,14,31,0,Left foot,Half volley,Open play,None,Light,Near post,Stationary,1,4+,0,1,,,charted_live
+7336,11,first,mka,11,Over,0,21,35,0,Right foot,Driven,Open play,Pass,Moderate,Near post,Running onto ball,0,4+,1,2,0,7,charted_live
+7463,11,second,mka,9,Goal,1,13,4,0,Right foot,Placed,Penalty,None,None,Center of goal,Running onto ball,1,0,0,1,0,4,charted_live
+7501,11,second,mka,9,Wide,0,16,5,0,Right foot,Driven,Open play,Pass,Moderate,Center of goal,Running onto ball,0,4+,1,4+,,,charted_live
+7525,11,second,opponent,,Goal,1,10,36,41,Left foot,Placed,Open play,Through ball,Moderate,Near post,Running onto ball,1,1,0,1,0,1,charted_live
+7581,11,second,mka,14,Save,0,9,11,0,Right foot,Driven,Open play,None,None,Center of goal,Running onto ball,1,4+,0,1,2,3,charted_live
+7606,11,second,mka,20,Blocked,0,8,3,0,Right foot,Driven,Open play,Pass,Heavy,Near post,Running onto ball,0,4+,1,1,,,charted_live
+7674,11,second,mka,8,Blocked,0,12,8,0,Right foot,Driven,Open play,None,Heavy,Center of goal,Cutting inside,1,3,1,2,,,charted_live
+7693,11,second,mka,10,Blocked,0,13,6,0,Right foot,Driven,Open play,Pass,Heavy,Center of goal,Stationary,1,4+,0,2,,,charted_live
+7746,11,second,opponent,,Wide,0,10,34,41,Left foot,Placed,Counterattack,Pass,Moderate,Center of goal,Running onto ball,1,3,1,2,,,charted_live
+7776,11,second,mka,9,Blocked,0,13,3,0,Head,Header,Open play,Cross,Moderate,Center of goal,Stationary,1,2,0,1,,,charted_live
+7810,11,second,mka,4,Save,0,17,7,0,Right foot,Volley,Open play,None,Moderate,Near post,Running onto ball,1,3,0,1,2,0,charted_live
+7811,11,second,mka,19,Goal,1,15,3,0,Right foot,Driven,Open play,None,None,Near post,Running onto ball,1,3,0,1,2,3,charted_live
+7827,11,second,mka,9,Wide,0,18,4,0,Left foot,Driven,Open play,None,Moderate,Near post,Cutting inside,0,4+,1,4+,,,charted_live
+7921,11,second,opponent,,Save,0,10,38,41,Right foot,Placed,Counterattack,Pass,Heavy,Near post,Running onto ball,0,4+,0,1,2,0,charted_live
+7929,11,second,opponent,,Post,0,16,29,41,Left foot,Half volley,Open play,Pass,Light,Center of goal,Running onto ball,0,0,0,1,0,7,charted_live
+7945,11,second,mka,16,Blocked,0,17,7,0,Left foot,Driven,Open play,None,Moderate,Center of goal,Running onto ball,1,4+,0,1,2,0,charted_live
+7949,11,second,mka,4,Save,0,11,7,0,Right foot,Driven,Corner,Pass,Moderate,Center of goal,Stationary,0,4+,0,1,2,0,charted_live
+7978,11,second,opponent,,Wide,0,18,26,41,Right foot,Driven,Open play,None,Light,Near post,Running onto ball,0,0,1,2,,,charted_live
+7985,11,second,opponent,,Wide,0,17,34,41,Right foot,Driven,Open play,Cross,Light,Center of goal,Running onto ball,1,3,0,1,,,charted_live
+7992,11,second,opponent,,Save,0,19,38,41,Right foot,Placed,Open play,Through ball,Heavy,Near post,Running onto ball,1,1,1,1,2,6,charted_live
+8025,12,first,mka,9,Goal,1,17,38,41,Right foot,Volley,Open play,Pass,Moderate,Center of goal,Running onto ball,1,2,0,1,0,5,charted_live
+8042,12,first,mka,9,Save,0,15,34,41,Right foot,Driven,Open play,None,Moderate,Center of goal,Running onto ball,0,2,1,2,2,6,charted_live
+8045,12,first,mka,5,Goal,1,13,39,41,Head,Header,Corner,Set piece,Heavy,Center of goal,Running onto ball,1,4+,0,1,1,6,charted_live
+8078,12,first,mka,,Goal,1,14,39,41,Left foot,Driven,Open play,Cross,Heavy,Center of goal,Cutting inside,1,3,0,1,1,2,charted_live
+8153,12,first,mka,14,Save,0,24,37,41,Left foot,Driven,Open play,Pass,None,Center of goal,Stationary,0,4+,0,2,1,4,charted_live
+8304,12,first,mka,8,Blocked,0,3,33,41,Right foot,Chip,Open play,None,None,Center of goal,Stationary,0,4+,1,3,,,charted_live
+8360,12,second,mka,10,Blocked,0,15,9,41,Right foot,Placed,Open play,Through ball,Moderate,Off line,Running onto ball,0,0,1,4+,,,charted_live
+8376,12,second,mka,10,Save,0,14,5,41,Right foot,Placed,Open play,Through ball,Light,Center of goal,Cutting inside,0,3,1,3,1,7,charted_live
+8404,12,2nd Half,opponent,,Goal,1,15,3,0,Right foot,Driven,Open play,None,Heavy,Center of goal,Running onto ball,1,4+,0,1,2,0,simulated_from_charted
+8460,12,2nd Half,mka,11,Goal,1,13,24,41,Right foot,Driven,Open play,Pass,Light,Center of goal,Running onto ball,0,3,0,1,0,3,simulated_from_charted
+8461,12,2nd Half,opponent,,Goal,1,13,17,0,Left foot,Chip,Open play,Cross,None,Off line,Stationary,0,4+,0,1,1,3,simulated_from_charted
+8462,13,1st Half,mka,10,Save,0,14,24,41,Right foot,Placed,Open play,Through ball,Light,Center of goal,Cutting inside,0,3,1,3,1,7,simulated_from_charted
+8518,13,1st Half,mka,8,Over,0,12,24,41,Right foot,Driven,Counterattack,None,Moderate,Center of goal,Running onto ball,1,3,0,1,0,5,simulated_from_charted
+8543,13,1st Half,mka,14,Post,0,16,28,41,Left foot,Half volley,Open play,Pass,Light,Center of goal,Running onto ball,0,0,0,1,0,7,simulated_from_charted
+8607,13,1st Half,opponent,,Wide,0,18,17,0,Left foot,Driven,Open play,None,Heavy,Far post,Arriving late,1,3,1,4+,,,simulated_from_charted
+8638,13,1st Half,opponent,,Save,0,10,17,0,Right foot,Driven,Open play,None,Moderate,Center of goal,Running onto ball,0,4+,0,1,2,4,simulated_from_charted
+8655,13,1st Half,opponent,,Over,0,13,17,0,Head,Header,Free kick,None,None,Center of goal,Running onto ball,1,3,0,1,,,simulated_from_charted
+8678,13,1st Half,mka,9,Save,0,16,35,41,Right foot,Driven,Open play,None,Moderate,Center of goal,Running onto ball,0,2,1,2,2,6,simulated_from_charted
+8722,13,1st Half,mka,8,Goal,1,12,24,41,Right foot,Driven,Open play,None,Light,Center of goal,Running onto ball,1,2,1,1,2,6,simulated_from_charted
+8742,13,1st Half,mka,4,Post,0,2,24,41,Right foot,Driven,Open play,Pass,None,Center of goal,Running onto ball,0,4+,0,1,0,6,simulated_from_charted
+8756,13,1st Half,opponent,,Wide,0,16,8,0,Right foot,Driven,Open play,Through ball,Light,Near post,Running onto ball,0,2,1,1,2,7,simulated_from_charted
+8844,13,2nd Half,mka,2,Post,0,17,3,0,Head,Header,Corner,Set piece,Moderate,Center of goal,Running onto ball,1,1,0,1,0,5,simulated_from_charted
+8937,13,2nd Half,opponent,,Blocked,0,8,24,41,Right foot,Driven,Open play,Cross,Light,Near post,Running onto ball,1,4+,0,1,,,simulated_from_charted
+8965,13,second,mka,14,Wide,0,11,7,0,Right foot,Driven,Open play,None,Moderate,Center of goal,Stationary,1,4+,0,1,,,charted_live
+9039,13,2nd Half,mka,14,Wide,0,11,7,0,Right foot,Driven,Open play,None,Moderate,Center of goal,Stationary,1,4+,0,1,,,simulated_from_charted
+9040,13,2nd Half,mka,14,Save,0,10,11,0,Right foot,Driven,Open play,None,None,Center of goal,Running onto ball,1,4+,0,1,2,3,simulated_from_charted
+9064,13,2nd Half,mka,19,Post,0,15,13,0,Left foot,Half volley,Open play,Pass,Light,Center of goal,Running onto ball,0,0,0,1,0,7,simulated_from_charted
+9083,13,2nd Half,mka,9,Blocked,0,14,2,0,Head,Header,Open play,Cross,Moderate,Center of goal,Stationary,1,2,0,1,,,simulated_from_charted
+9084,13,2nd Half,opponent,,Save,0,15,24,41,Right foot,Placed,Open play,None,Moderate,Center of goal,Stationary,0,1,1,1,0,5,simulated_from_charted
+9085,13,2nd Half,opponent,,Over,0,12,33,41,Left foot,Half volley,Open play,Pass,Heavy,Center of goal,Stationary,0,4+,0,2,,,simulated_from_charted
+9202,14,1st Half,opponent,,Goal,1,10,17,0,Left foot,Placed,Open play,None,Heavy,Center of goal,Running onto ball,1,4+,0,1,2,6,simulated_from_charted
+9226,14,1st Half,opponent,,Blocked,0,9,4,0,Right foot,Driven,Open play,Pass,Heavy,Near post,Running onto ball,0,4+,1,1,,,simulated_from_charted
+9243,14,1st Half,opponent,,Blocked,0,14,2,0,Head,Header,Open play,Cross,Moderate,Center of goal,Stationary,1,2,0,1,,,simulated_from_charted
+9262,14,1st Half,mka,9,Save,0,14,35,41,Right foot,Driven,Open play,None,Moderate,Center of goal,Running onto ball,0,2,1,2,2,6,simulated_from_charted
+9304,14,1st Half,mka,14,Save,0,17,28,41,Right foot,Placed,Free kick,None,Light,Center of goal,Stationary,0,4+,0,1,1,0,simulated_from_charted
+9351,14,1st Half,mka,9,Goal,1,17,36,41,Left foot,Placed,Open play,Pass,Moderate,Near post,Running onto ball,0,3,0,1,2,7,simulated_from_charted
+9370,14,1st Half,mka,14,Save,0,9,30,41,Right foot,Driven,Open play,None,None,Center of goal,Running onto ball,1,4+,0,1,2,3,simulated_from_charted
+9473,14,first,mka,3,Goal,1,12,39,0,Right foot,Driven,Open play,Pass,Light,Center of goal,Running onto ball,0,3,0,1,0,3,charted_live
+9478,14,first,mka,9,Save,0,18,36,0,Right foot,Driven,Open play,Pass,Moderate,Near post,Running onto ball,0,4+,1,2,1,2,charted_live
+9481,14,first,opponent,,Save,0,14,13,41,Right foot,Placed,Open play,None,Moderate,Center of goal,Stationary,0,1,1,1,0,5,charted_live
+9550,14,2nd Half,mka,10,Post,0,15,4,0,Head,Header,Corner,Cross,Moderate,Center of goal,Stationary,1,4+,0,1,1,0,simulated_from_charted
+9595,14,2nd Half,mka,8,Goal,1,13,17,0,Left foot,Chip,Open play,Cross,None,Off line,Stationary,0,4+,0,1,1,3,simulated_from_charted
+9596,14,2nd Half,mka,10,Wide,0,17,7,0,Right foot,Driven,Open play,Through ball,Light,Near post,Running onto ball,0,2,1,1,2,7,simulated_from_charted
+9618,14,2nd Half,mka,10,Goal,1,14,1,0,Left foot,Driven,Open play,Cross,Heavy,Center of goal,Cutting inside,1,3,0,1,1,2,simulated_from_charted
+9619,14,2nd Half,opponent,,Blocked,0,12,24,41,Left foot,Driven,Free kick,None,None,Center of goal,Running onto ball,1,4+,0,1,,,simulated_from_charted
+9659,14,2nd Half,mka,9,Wide,0,16,2,0,Head,Header,Corner,Cross,Heavy,Center of goal,Stationary,1,4+,0,1,,,simulated_from_charted
+9772,14,2nd Half,opponent,,Post,0,13,37,41,Head,Header,Corner,Cross,Moderate,Center of goal,Stationary,1,4+,0,1,1,0,simulated_from_charted
+9799,14,2nd Half,mka,25,Post,0,17,13,0,Left foot,Half volley,Open play,Pass,Light,Center of goal,Running onto ball,0,0,0,1,0,7,simulated_from_charted
+9865,15,1st Half,opponent,,Over,0,14,17,0,Right foot,Chip,Open play,Pass,None,Center of goal,Running onto ball,1,2,0,1,,,simulated_from_charted
+9988,15,1st Half,mka,11,Save,0,11,35,41,Right foot,Driven,Corner,Pass,Moderate,Center of goal,Stationary,0,4+,0,1,2,0,simulated_from_charted
+10011,15,1st Half,opponent,,Goal,1,13,1,0,Left foot,Driven,Open play,Cross,Heavy,Center of goal,Cutting inside,1,3,0,1,1,2,simulated_from_charted
+10034,15,1st Half,mka,18,Wide,0,17,25,41,Right foot,Driven,Open play,None,Light,Near post,Running onto ball,0,0,1,2,,,simulated_from_charted
+10073,15,1st Half,mka,4,Blocked,0,15,24,41,Right foot,Driven,Open play,Pass,Moderate,Center of goal,Running onto ball,0,1,0,1,1,4,simulated_from_charted
+10074,15,1st Half,mka,18,Save,0,9,31,41,Right foot,Driven,Open play,None,None,Center of goal,Running onto ball,1,4+,0,1,2,3,simulated_from_charted
+10087,15,1st Half,mka,20,Post,0,2,24,41,Right foot,Driven,Open play,Pass,None,Center of goal,Running onto ball,0,4+,0,1,0,6,simulated_from_charted
+10109,15,2nd Half,opponent,,Goal,1,13,38,41,Right foot,Driven,Open play,None,Heavy,Center of goal,Running onto ball,1,4+,0,1,2,0,simulated_from_charted
+10110,15,2nd Half,mka,10,Save,0,13,17,0,Head,Header,Counterattack,Cross,Light,Center of goal,Running onto ball,1,3,0,1,1,6,simulated_from_charted
+10135,15,2nd Half,opponent,,Goal,1,12,24,41,Left foot,Chip,Open play,Cross,None,Off line,Stationary,0,4+,0,1,1,3,simulated_from_charted
+10184,15,2nd Half,opponent,,Save,0,12,37,41,Head,Header,Corner,Cross,Heavy,Center of goal,Stationary,1,4+,0,1,0,4,simulated_from_charted
+10222,15,2nd Half,mka,25,Save,0,12,13,0,Right foot,Placed,Free kick,Pass,None,Center of goal,Stationary,0,4+,0,1,2,0,simulated_from_charted
+10241,15,2nd Half,opponent,,Save,0,24,36,41,Left foot,Driven,Open play,Pass,None,Center of goal,Stationary,0,4+,0,2,1,4,simulated_from_charted
+10270,15,2nd Half,mka,4,Over,0,3,17,0,Right foot,Driven,Free kick,None,None,Center of goal,Stationary,1,4+,0,1,,,simulated_from_charted
+10287,15,2nd Half,opponent,,Over,0,13,35,41,Left foot,Half volley,Open play,Pass,Heavy,Center of goal,Stationary,0,4+,0,2,,,simulated_from_charted
+10343,15,2nd Half,mka,9,Wide,0,12,17,0,Head,Header,Corner,Set piece,Heavy,Near post,Stationary,1,4+,0,1,,,simulated_from_charted
+10361,15,2nd Half,mka,2,Save,0,5,17,0,Right foot,Driven,Open play,Pass,Moderate,Near post,Stationary,0,4+,1,3,2,4,simulated_from_charted
+10388,16,1st Half,opponent,,Goal,1,12,4,0,Right foot,Driven,Penalty,None,None,Center of goal,Running onto ball,1,0,0,1,0,2,simulated_from_charted
+10410,16,1st Half,mka,11,Save,0,9,24,41,Right foot,Driven,Open play,None,Moderate,Center of goal,Cutting inside,0,1,1,4+,1,3,simulated_from_charted
+10411,16,1st Half,opponent,,Post,0,3,17,0,Right foot,Driven,Open play,Pass,None,Center of goal,Running onto ball,0,4+,0,1,0,6,simulated_from_charted
+10463,16,1st Half,mka,10,Post,0,2,24,41,Right foot,Driven,Open play,Pass,None,Center of goal,Running onto ball,0,4+,0,1,0,6,simulated_from_charted
+10464,16,1st Half,opponent,,Wide,0,13,17,0,Head,Header,Open play,Cross,Heavy,Center of goal,Stationary,1,1,0,1,,,simulated_from_charted
+10490,16,1st Half,opponent,,Wide,0,10,6,0,Left foot,Placed,Counterattack,Pass,Moderate,Center of goal,Running onto ball,1,3,1,2,,,simulated_from_charted
+10530,16,1st Half,mka,14,Goal,1,16,38,41,Head,Placed,Open play,Cross,Moderate,Center of goal,Stationary,1,3,0,1,2,0,simulated_from_charted
+10531,16,1st Half,mka,20,Wide,0,17,24,41,Head,Driven,Open play,Cross,Light,Near post,Stationary,1,4+,0,1,,,simulated_from_charted
+10532,16,1st Half,opponent,,Save,0,15,17,0,Right foot,Placed,Open play,Through ball,Light,Center of goal,Cutting inside,0,3,1,3,1,7,simulated_from_charted
+10575,16,1st Half,opponent,,Save,0,9,11,0,Right foot,Driven,Open play,None,None,Center of goal,Running onto ball,1,4+,0,1,2,3,simulated_from_charted
+10624,16,1st Half,mka,14,Goal,1,9,36,41,Left foot,Placed,Open play,Through ball,Moderate,Near post,Running onto ball,1,1,0,1,0,1,simulated_from_charted
+10625,16,1st Half,opponent,,Wide,0,17,17,0,Left foot,Driven,Open play,None,Heavy,Far post,Arriving late,1,3,1,4+,,,simulated_from_charted
+10669,16,1st Half,mka,10,Save,0,19,39,41,Right foot,Placed,Open play,Through ball,Heavy,Near post,Running onto ball,1,1,1,1,2,6,simulated_from_charted
+10670,16,1st Half,mka,14,Save,0,7,31,41,Right foot,Driven,Free kick,None,None,Center of goal,Stationary,1,1,0,1,2,5,simulated_from_charted
+10720,16,2nd Half,opponent,,Over,0,19,31,41,Right foot,Driven,Open play,Pass,None,Center of goal,Stationary,0,2,1,2,0,6,simulated_from_charted
+10749,16,2nd Half,mka,10,Over,0,13,17,0,Left foot,Driven,Open play,None,Moderate,Center of goal,Arriving late,0,3,0,1,,,simulated_from_charted
+10750,16,2nd Half,mka,14,Post,0,15,12,0,Left foot,Half volley,Open play,Pass,Light,Center of goal,Running onto ball,0,0,0,1,0,7,simulated_from_charted
+10779,16,2nd Half,opponent,,Goal,1,11,24,41,Left foot,Placed,Open play,None,Heavy,Center of goal,Running onto ball,1,4+,0,1,2,6,simulated_from_charted
+10836,16,2nd Half,mka,10,Save,0,15,17,0,Right foot,Placed,Open play,Through ball,Light,Center of goal,Cutting inside,0,3,1,3,1,7,simulated_from_charted
+10864,16,2nd Half,opponent,,Goal,1,18,35,41,Left foot,Placed,Open play,Pass,Moderate,Near post,Running onto ball,0,3,0,1,2,7,simulated_from_charted
+10865,16,2nd Half,mka,4,Blocked,0,7,17,0,Right foot,Driven,Open play,None,Heavy,Center of goal,Cutting inside,0,4+,1,3,,,simulated_from_charted
+10894,16,2nd Half,opponent,,Wide,0,11,34,41,Left foot,Placed,Counterattack,Pass,Moderate,Center of goal,Running onto ball,1,3,1,2,,,simulated_from_charted
+10969,16,2nd Half,mka,2,Over,0,8,17,0,Right foot,Driven,Open play,Pass,Light,Near post,Running onto ball,0,3,1,2,,,simulated_from_charted
+11079,16,2nd Half,opponent,,Wide,0,13,37,41,Left foot,Driven,Open play,Pass,Moderate,Center of goal,Running onto ball,1,3,0,1,,,simulated_from_charted
+11109,17,1st Half,opponent,,Post,0,16,12,0,Left foot,Half volley,Open play,Pass,Light,Center of goal,Running onto ball,0,0,0,1,0,7,simulated_from_charted
+11162,17,1st Half,opponent,,Wide,0,17,1,0,Head,Header,Corner,Cross,Heavy,Center of goal,Stationary,1,4+,0,1,,,simulated_from_charted
+11163,17,1st Half,opponent,,Post,0,15,2,0,Head,Header,Corner,Cross,Moderate,Center of goal,Stationary,1,4+,0,1,1,0,simulated_from_charted
+11212,17,1st Half,mka,5,Goal,1,12,40,41,Head,Header,Corner,Set piece,Heavy,Center of goal,Running onto ball,1,4+,0,1,1,6,simulated_from_charted
+11213,17,1st Half,mka,14,Goal,1,16,37,41,Head,Placed,Open play,Cross,Moderate,Center of goal,Stationary,1,3,0,1,2,0,simulated_from_charted
+11214,17,1st Half,mka,20,Save,0,10,24,41,Right foot,Driven,Open play,None,Moderate,Center of goal,Cutting inside,0,1,1,4+,1,3,simulated_from_charted
+11215,17,1st Half,mka,10,Wide,0,14,36,41,Head,Header,Open play,Cross,Moderate,Center of goal,Stationary,1,4+,0,1,,,simulated_from_charted
+11261,17,1st Half,mka,9,Post,0,16,30,41,Left foot,Half volley,Open play,Pass,Light,Center of goal,Running onto ball,0,0,0,1,0,7,simulated_from_charted
+11262,17,1st Half,opponent,,Post,0,13,4,0,Head,Header,Corner,Cross,Moderate,Center of goal,Stationary,1,4+,0,1,1,0,simulated_from_charted
+11286,17,1st Half,mka,20,Goal,1,14,24,41,Left foot,Chip,Open play,Cross,None,Off line,Stationary,0,4+,0,1,1,3,simulated_from_charted
+11345,17,1st Half,mka,4,Goal,1,12,36,41,Right foot,Driven,Open play,Pass,None,Center of goal,Running onto ball,1,1,0,1,2,5,simulated_from_charted
+11346,17,1st Half,opponent,,Blocked,0,13,7,0,Right foot,Driven,Open play,None,Heavy,Center of goal,Cutting inside,1,3,1,2,,,simulated_from_charted
+11373,17,1st Half,mka,20,Goal,1,14,24,41,Head,Header,Open play,Cross,Light,Near post,Running onto ball,1,4+,0,1,1,0,simulated_from_charted
+11441,17,2nd Half,mka,10,Goal,1,13,4,0,Right foot,Placed,Penalty,None,None,Center of goal,Stationary,1,0,0,1,2,1,simulated_from_charted
+11442,17,2nd Half,opponent,,Over,0,14,24,41,Right foot,Driven,Counterattack,None,Moderate,Center of goal,Running onto ball,1,3,0,1,0,5,simulated_from_charted
+11506,17,2nd Half,opponent,,Post,0,13,37,41,Head,Header,Corner,Cross,Moderate,Center of goal,Stationary,1,4+,0,1,1,0,simulated_from_charted
+11526,17,2nd Half,mka,4,Save,0,6,7,0,Left foot,Placed,Free kick,None,None,Not visible,Stationary,1,4+,0,1,0,6,simulated_from_charted
+11548,17,2nd Half,opponent,,Over,0,13,24,41,Right foot,Chip,Open play,Pass,None,Center of goal,Running onto ball,1,2,0,1,,,simulated_from_charted
+11598,17,2nd Half,mka,2,Save,0,8,8,0,Left foot,Placed,Free kick,None,None,Not visible,Stationary,1,4+,0,1,0,6,simulated_from_charted
+11599,17,2nd Half,mka,8,Blocked,0,14,17,0,Right foot,Placed,Open play,Through ball,Moderate,Off line,Running onto ball,0,0,1,4+,,,simulated_from_charted
+11639,17,2nd Half,mka,11,Over,0,8,17,0,Right foot,Driven,Open play,Pass,Light,Near post,Running onto ball,0,3,1,2,,,simulated_from_charted
+11640,17,2nd Half,mka,19,Wide,0,9,9,0,Left foot,Driven,Open play,None,Moderate,Center of goal,Running onto ball,1,4+,1,2,,,simulated_from_charted
+11706,17,2nd Half,mka,11,Wide,0,17,6,0,Right foot,Driven,Open play,Cross,Light,Center of goal,Running onto ball,1,3,0,1,,,simulated_from_charted
+11753,18,1st Half,mka,9,Goal,1,11,24,41,Right foot,Placed,Open play,Cross,Moderate,Center of goal,Arriving late,1,4+,0,1,2,6,simulated_from_charted
+11844,18,1st Half,mka,18,Save,0,18,35,41,Right foot,Volley,Open play,None,Moderate,Near post,Running onto ball,1,3,0,1,2,0,simulated_from_charted
+11886,18,1st Half,mka,19,Goal,1,14,38,41,Right foot,Driven,Open play,None,None,Near post,Running onto ball,1,3,0,1,2,3,simulated_from_charted
+11887,18,1st Half,mka,8,Over,0,13,24,41,Head,Header,Free kick,None,None,Center of goal,Running onto ball,1,3,0,1,,,simulated_from_charted
+11888,18,1st Half,opponent,,Wide,0,6,17,0,Right foot,Driven,Open play,Pass,Light,Far post,Running onto ball,0,1,0,1,2,0,simulated_from_charted
+11908,18,1st Half,opponent,,Save,0,15,2,0,Right foot,Placed,Free kick,Cross,Light,Center of goal,Stationary,1,4+,0,1,2,0,simulated_from_charted
+11925,18,1st Half,mka,9,Wide,0,17,40,41,Head,Header,Corner,Cross,Heavy,Center of goal,Stationary,1,4+,0,1,,,simulated_from_charted
+11926,18,1st Half,opponent,,Save,0,16,7,0,Right foot,Driven,Open play,None,Moderate,Center of goal,Running onto ball,0,2,1,2,2,6,simulated_from_charted
+11943,18,1st Half,mka,9,Goal,1,14,36,41,Right foot,Driven,Penalty,None,None,Center of goal,Running onto ball,1,0,0,1,0,2,simulated_from_charted
+11980,18,1st Half,mka,9,Wide,0,15,35,41,Right foot,Driven,Open play,Pass,Moderate,Center of goal,Running onto ball,0,4+,1,4+,,,simulated_from_charted
+12000,18,1st Half,mka,10,Save,0,18,24,41,Right foot,Placed,Open play,Pass,Heavy,Center of goal,Arriving late,0,2,0,1,2,4,simulated_from_charted
+12001,18,1st Half,mka,4,Wide,0,16,24,41,Right foot,Placed,Open play,Cutback,Light,Center of goal,Stationary,0,1,1,3,,,simulated_from_charted
+12026,18,1st Half,mka,20,Save,0,5,24,41,Right foot,Driven,Open play,None,Heavy,Near post,Running onto ball,0,3,1,4+,2,0,simulated_from_charted
+12042,18,2nd Half,mka,9,Save,0,18,4,0,Right foot,Driven,Open play,Pass,Moderate,Near post,Cutting inside,1,4+,1,1,2,6,simulated_from_charted
+12068,18,2nd Half,mka,9,Save,0,14,17,0,Right foot,Placed,Open play,None,Moderate,Center of goal,Stationary,0,1,1,1,0,5,simulated_from_charted
+12093,18,2nd Half,opponent,,Save,0,12,28,41,Right foot,Placed,Free kick,Pass,None,Center of goal,Stationary,0,4+,0,1,2,0,simulated_from_charted
+12094,18,2nd Half,opponent,,Save,0,11,24,41,Head,Header,Open play,Cross,Moderate,Center of goal,Running onto ball,1,4+,0,1,1,4,simulated_from_charted
+12142,18,2nd Half,opponent,,Goal,1,13,24,41,Right foot,Driven,Open play,Pass,Light,Center of goal,Running onto ball,0,3,0,1,0,3,simulated_from_charted
+12143,18,2nd Half,mka,19,Wide,0,13,11,0,Right foot,Driven,Open play,Pass,Moderate,Center of goal,Stationary,0,3,0,1,,,simulated_from_charted
+12274,18,2nd Half,opponent,,Goal,1,12,24,41,Left foot,Chip,Open play,Cross,None,Off line,Stationary,0,4+,0,1,1,3,simulated_from_charted
+12291,18,2nd Half,opponent,,Save,0,18,35,41,Right foot,Volley,Open play,None,Moderate,Near post,Running onto ball,1,3,0,1,2,0,simulated_from_charted
+12381,19,1st Half,opponent,,Blocked,0,16,5,0,Right foot,Driven,Open play,None,Heavy,Near post,Running onto ball,0,4+,1,4+,2,7,simulated_from_charted
+12403,19,1st Half,opponent,,Goal,1,9,17,0,Right foot,Placed,Open play,Pass,Moderate,Center of goal,Running onto ball,0,2,1,4+,2,7,simulated_from_charted
+12404,19,1st Half,opponent,,Post,0,17,3,0,Head,Header,Corner,Set piece,Moderate,Center of goal,Running onto ball,1,1,0,1,0,5,simulated_from_charted
+12534,19,1st Half,opponent,,Goal,1,9,5,0,Left foot,Placed,Open play,Through ball,Moderate,Near post,Running onto ball,1,1,0,1,0,1,simulated_from_charted
+12535,19,1st Half,mka,10,Over,0,9,36,41,Head,Header,Open play,Cross,Heavy,Center of goal,Running onto ball,1,4+,0,1,,,simulated_from_charted
+12536,19,1st Half,opponent,,Blocked,0,10,4,0,Left foot,Driven,Open play,Pass,Light,Near post,Running onto ball,1,4+,1,3,,,simulated_from_charted
+12537,19,1st Half,opponent,,Wide,0,16,17,0,Head,Driven,Open play,Cross,Light,Near post,Stationary,1,4+,0,1,,,simulated_from_charted
+12554,19,1st Half,opponent,,Over,0,11,11,0,Right foot,Placed,Free kick,None,Moderate,Center of goal,Stationary,1,4+,0,1,,,simulated_from_charted
+12555,19,1st Half,opponent,,Post,0,17,2,0,Head,Header,Corner,Set piece,Moderate,Center of goal,Running onto ball,1,1,0,1,0,5,simulated_from_charted
+12573,19,1st Half,opponent,,Goal,1,15,3,0,Head,Placed,Open play,Cross,Moderate,Center of goal,Stationary,1,3,0,1,2,0,simulated_from_charted
+12574,19,1st Half,opponent,,Goal,1,13,17,0,Right foot,Driven,Open play,None,Light,Center of goal,Running onto ball,1,2,1,1,2,6,simulated_from_charted
+12593,19,1st Half,mka,19,Save,0,9,38,41,Right foot,Placed,Counterattack,Pass,Heavy,Near post,Running onto ball,0,4+,0,1,2,0,simulated_from_charted
+12648,19,2nd Half,mka,4,Save,0,17,6,0,Right foot,Volley,Open play,None,Moderate,Near post,Running onto ball,1,3,0,1,2,0,simulated_from_charted
+12649,19,2nd Half,opponent,,Post,0,15,37,41,Head,Header,Corner,Set piece,Moderate,Center of goal,Running onto ball,1,1,0,1,0,5,simulated_from_charted
+12663,19,2nd Half,mka,10,Save,0,18,17,0,Left foot,Driven,Open play,None,Heavy,Near post,Running onto ball,0,2,1,4+,1,1,simulated_from_charted
+12677,19,2nd Half,opponent,,Wide,0,17,26,41,Right foot,Driven,Open play,None,Light,Near post,Running onto ball,0,0,1,2,,,simulated_from_charted
+12797,19,2nd Half,mka,18,Post,0,15,4,0,Head,Header,Corner,Cross,Moderate,Center of goal,Stationary,1,4+,0,1,1,0,simulated_from_charted
+12820,19,2nd Half,mka,14,Save,0,6,12,0,Right foot,Driven,Free kick,None,None,Center of goal,Stationary,1,1,0,1,2,5,simulated_from_charted
+12838,19,2nd Half,opponent,,Over,0,12,24,41,Left foot,Driven,Open play,None,Moderate,Center of goal,Arriving late,0,3,0,1,,,simulated_from_charted
